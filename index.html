@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Password Strength Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Password Strength Analyzer</h2>
+
+<input type="password" id="password" placeholder="Enter password" oninput="checkPassword()">
+
+<br><br>
+<button onclick="togglePassword()">Show / Hide</button>
+
+<!-- Strength Text -->
+<p id="strength"></p>
+
+<!-- Strength Bar -->
+<div id="bar-container">
+  <div id="strength-bar"></div>
+</div>
+
+<!-- Suggestions -->
+<p id="suggestions"></p>
+
+<!-- Rules -->
+<ul id="rules">
+  <li id="length">At least 8 characters</li>
+  <li id="uppercase">One uppercase letter</li>
+  <li id="number">One number</li>
+  <li id="special">One special character</li>
+</ul>
+
+<br>
+<button onclick="copyPassword()">Copy Password</button>
+
+<br><br>
+<button onclick="generatePassword()">Generate Strong Password</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
